@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BugArcade — AI Testers For Every Screen</title>
+<meta name="description" content="BugArcade deploys autonomous AI testers across 38+ Mobile, Tablet, Laptop, and Desktop devices plus iOS & Android apps.">
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Press+Start+2P&family=Silkscreen:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="arcade.css">
+</head>
+<body>
+  <header class="hud">
+    <a class="brand" href="#hero">BUGARCADE</a>
+    <div class="hud-stats">
+      <span>XP <b id="hud-xp">000000</b></span>
+      <span>LEVEL <b id="hud-lvl">1/6</b></span>
+    </div>
+    <nav class="nav">
+      <a href="#overworld">OVERWORLD</a>
+      <a href="#skills">SKILLS</a>
+      <a href="#projects">SAVE FILES</a>
+      <a href="#services">POWER-UPS</a>
+      <a class="btn btn-primary" style="padding:7px 12px;font-size:11px" href="/app/">▶ LAUNCH APP</a>
+    </nav>
+  </header>
+
+  <div class="xp-rail" aria-hidden="true">
+    <div class="xp-pip"></div><div class="xp-pip"></div><div class="xp-pip"></div><div class="xp-pip"></div>
+    <div class="xp-pip"></div><div class="xp-pip"></div><div class="xp-pip"></div><div class="xp-pip"></div>
+    <div class="xp-pip"></div><div class="xp-pip"></div><div class="xp-pip"></div><div class="xp-pip"></div>
+  </div>
+
+  <main class="wrap">
+    <!-- LV. 01 SPAWN -->
+    <section class="hero" id="hero">
+      <div>
+        <div class="coin-tag pulse">▶ INSERT COIN</div>
+        <h1>TEST EVERY SCREEN.<span>CATCH EVERY BUG.</span></h1>
+        <div class="kicker-red">AUTONOMOUS MULTI-DEVICE QA HARNESS</div>
+        <p class="lead">AI PERSONA TESTERS FOR WEBSITES (WEB &amp; PHONE VIEW) AND MOBILE APPS (iOS &amp; ANDROID). 38+ REAL DEVICES, VISUAL MAPS &amp; EXECUTIVE REPORTS.</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="/app/">▶ START TESTING</a>
+          <a class="btn btn-ghost" href="#projects">VIEW SAVE FILES</a>
+        </div>
+      </div>
+
+      <div class="cabinet">
+        <div class="cab-top"><span>● ONLINE / PLAYER 01</span><span>WORLD 01</span></div>
+        <div class="scene">
+          <div class="scene-stars"></div>
+          <div class="scene-moon"></div>
+          <div class="pixel-bot">
+            <svg width="88" height="88" viewBox="0 0 16 16" shape-rendering="crispEdges" aria-hidden="true">
+              <rect x="4" y="2" width="8" height="7" fill="#ffe9b8"/>
+              <rect x="5" y="4" width="2" height="2" fill="#0f0f1e"/>
+              <rect x="9" y="4" width="2" height="2" fill="#0f0f1e"/>
+              <rect x="6" y="7" width="4" height="1" fill="#ff4d5a"/>
+              <rect x="7" y="0" width="2" height="2" fill="#7af26a"/>
+              <rect x="3" y="9" width="10" height="5" fill="#7af26a"/>
+              <rect x="5" y="10" width="6" height="3" fill="#0f0f1e"/>
+              <rect x="4" y="14" width="3" height="2" fill="#ffe9b8"/>
+              <rect x="9" y="14" width="3" height="2" fill="#ffe9b8"/>
+            </svg>
+            <div class="badge-id">QA / BOT 01</div>
+          </div>
+          <div class="scene-grid"></div>
+        </div>
+        <div class="cab-foot"><span class="blink">READY</span><span>ARCADE.SQATESTING.COM</span></div>
+      </div>
+    </section>
+
+    <!-- LV. 02 OVERWORLD & PLAYER PROFILE -->
+    <section id="overworld" class="reveal">
+      <div class="sec-head">
+        <small>◆ OVERWORLD / SELECT STAGE · 01 — 06</small>
+        <h2>CHOOSE YOUR LEVEL.</h2>
+      </div>
+      <div class="overworld" style="margin-bottom:32px">
+        <a class="ov-node" href="#hero"><span>LV. 01 ▶</span><b>SPAWN</b></a>
+        <a class="ov-node" href="#overworld"><span>LV. 02 ◇</span><b>PROFILE</b></a>
+        <a class="ov-node" href="#skills"><span>LV. 03 ◇</span><b>SKILLS</b></a>
+        <a class="ov-node" href="#projects"><span>LV. 04 ◇</span><b>SAVE FILES</b></a>
+        <a class="ov-node" href="#services"><span>LV. 05 ◇</span><b>POWER UPS</b></a>
+        <a class="ov-node" href="#contact"><span>LV. 06 ◇</span><b>FINAL STAGE</b></a>
+      </div>
+
+      <div class="rpg-box">
+        <div class="rpg-bar">
+          <span>PLAYER FILE / 001 · <b style="color:var(--green)">● AVAILABLE</b></span>
+          <span>CLASS / QA HARNESS</span>
+        </div>
+        <div class="rpg-tabs">
+          <button type="button" class="rpg-tab on" data-tab="bio">BIO</button>
+          <button type="button" class="rpg-tab" data-tab="loadout">LOADOUT</button>
+          <button type="button" class="rpg-tab" data-tab="status">STATUS</button>
+        </div>
+        <div class="rpg-body" id="rpg-body">BugArcade deploys autonomous AI personas across 38+ real Mobile, Tablet, Laptop, and Desktop devices plus iOS &amp; Android apps — finding layout breaks, CSP/console errors, and UX blockers before users do.</div>
+      </div>
+    </section>
+
+    <!-- LV. 03 STAT SHEET / SKILL TREE -->
+    <section id="skills" class="reveal">
+      <div class="sec-head">
+        <small>◆ STAT SHEET</small>
+        <h2>THE FULL STACK. MAXED OUT.</h2>
+      </div>
+      <div class="skill-grid">
+        <div class="skill-branch">
+          <h3>◆ WEBSITE (WEB VIEW)</h3>
+          <div class="skill-nodes">
+            <button type="button" class="snode on" data-desc="ABILITY / 1080p–4K DESKTOP: Mouse clicks, hover menus, wheel scrolling, and full-width layout inspection.">DESKTOP 4K</button>
+            <button type="button" class="snode" data-desc="ABILITY / MACBOOK &amp; LAPTOP: 1280×800, 1440×900, 1512×982, and 1728×1117 viewport verification.">LAPTOP</button>
+            <button type="button" class="snode" data-desc="ABILITY / ULTRAWIDE: 3440×1440 21:9 container max-width and alignment checks.">ULTRAWIDE</button>
+          </div>
+          <div class="sdesc">ABILITY / 1080p–4K DESKTOP: Mouse clicks, hover menus, wheel scrolling, and full-width layout inspection.</div>
+        </div>
+
+        <div class="skill-branch">
+          <h3>◆ WEBSITE (PHONE VIEW)</h3>
+          <div class="skill-nodes">
+            <button type="button" class="snode on" data-desc="ABILITY / APPLE iOS: iPhone 16 Pro Max, 16 Pro, 15, SE &amp; iPad Pro/Air on WebKit.">iPHONE / iPAD</button>
+            <button type="button" class="snode" data-desc="ABILITY / SAMSUNG &amp; ANDROID: Galaxy S24 Ultra, Z Fold 5, Pixel 9 Pro, OnePlus 12, Xiaomi 14 &amp; Nothing.">GALAXY / PIXEL</button>
+            <button type="button" class="snode" data-desc="ABILITY / TOUCH &amp; A11Y: 24px+ touch target checks, horizontal overflow &amp; unlabeled control detection.">TOUCH A11Y</button>
+          </div>
+          <div class="sdesc">ABILITY / APPLE iOS: iPhone 16 Pro Max, 16 Pro, 15, SE &amp; iPad Pro/Air on WebKit.</div>
+        </div>
+
+        <div class="skill-branch">
+          <h3>◆ MOBILE APP TESTING</h3>
+          <div class="skill-nodes">
+            <button type="button" class="snode on" data-desc="ABILITY / ANDROID EMULATOR: ADB + uiautomator XML + 200% font, RTL Arabic, color-blind filters &amp; flaky networks.">ANDROID</button>
+            <button type="button" class="snode" data-desc="ABILITY / iOS SIMULATOR: AXe + simctl across iPhone &amp; iPad Simulators in 14+ languages.">iOS SIM</button>
+            <button type="button" class="snode" data-desc="ABILITY / REPLAY TRACES: Compile explored paths into deterministic regression checks.">REPLAY</button>
+          </div>
+          <div class="sdesc">ABILITY / ANDROID EMULATOR: ADB + uiautomator XML + 200% font, RTL Arabic, color-blind filters &amp; flaky networks.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- LV. 04 SAVE FILES (MULTI-PAGE CASE STUDIES) -->
+    <section id="projects" class="reveal">
+      <div class="sec-head">
+        <small>◆ SAVE FILES / SELECT CARTRIDGE</small>
+        <h2>CHOOSE YOUR MODE.</h2>
+      </div>
+      <div class="rom-grid">
+        <a class="rom" href="projects/web-view.html">
+          <div>
+            <div class="rom-meta"><span>◆ SAVE FILE · ROM 01</span><span>16-BIT</span></div>
+            <h3>WEBSITE WEB VIEW</h3>
+            <p>Test any URL across MacBook, ThinkPad, Dell XPS, iMac 24", 1080p FHD, QHD, 4K &amp; 34" Ultrawide monitors.</p>
+            <div class="rom-tags"><span>CHROME</span><span>SAFARI</span><span>HOVER</span><span>4K</span></div>
+          </div>
+          <span class="rom-play">▶ PLAY CASE STUDY</span>
+        </a>
+
+        <a class="rom" href="projects/phone-view.html">
+          <div>
+            <div class="rom-meta"><span>◆ SAVE FILE · ROM 02</span><span>16-BIT</span></div>
+            <h3>WEBSITE PHONE VIEW</h3>
+            <p>Test mobile &amp; tablet responsiveness across Apple, Samsung, Google Pixel, OnePlus, Xiaomi &amp; Nothing.</p>
+            <div class="rom-tags"><span>WEBKIT</span><span>CHROMIUM</span><span>TOUCH</span><span>RTL</span></div>
+          </div>
+          <span class="rom-play">▶ PLAY CASE STUDY</span>
+        </a>
+
+        <a class="rom" href="projects/app-testing.html">
+          <div>
+            <div class="rom-meta"><span>◆ SAVE FILE · ROM 03</span><span>16-BIT</span></div>
+            <h3>MOBILE APP TESTING</h3>
+            <p>Deploy AI personas on native &amp; cross-platform apps (Flutter, React Native, Expo, Kotlin, Swift).</p>
+            <div class="rom-tags"><span>ANDROID</span><span>iOS</span><span>PERSONAS</span><span>SUMMARY.MD</span></div>
+          </div>
+          <span class="rom-play">▶ PLAY CASE STUDY</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- LV. 05 POWER-UPS -->
+    <section id="services" class="reveal">
+      <div class="sec-head">
+        <small>◆ POWER-UPS</small>
+        <h2>HOW BUGARCADE HELPS.</h2>
+      </div>
+      <div class="power-grid">
+        <div class="power">
+          <small>ITEM / 01</small>
+          <h3>MULTI-SCREEN</h3>
+          <p>Split every device into its own card in its true phone, tablet, laptop, or desktop aspect ratio.</p>
+          <div class="steps">01 / Pick · 02 / Run · 03 / Compare</div>
+        </div>
+        <div class="power">
+          <small>ITEM / 02</small>
+          <h3>BUG HUNTER</h3>
+          <p>Automatically flags CSP/console errors, HTTP 4xx/5xx, horizontal overflow &amp; tiny tap targets.</p>
+          <div class="steps">01 / Detect · 02 / Pin · 03 / Guard</div>
+        </div>
+        <div class="power">
+          <small>ITEM / 03</small>
+          <h3>ANY AI READY</h3>
+          <p>Drive tests via CLI or HTTP REST API from Claude, Gemini, GPT, OpenRouter, or local LLMs.</p>
+          <div class="steps">01 / Call API · 02 / Read JSON · 03 / Fix</div>
+        </div>
+        <div class="power">
+          <small>ITEM / 04</small>
+          <h3>FULL REPORTS</h3>
+          <p>Generates original SUMMARY.md tables plus self-contained HTML/PDF reports with screenshots.</p>
+          <div class="steps">01 / Score · 02 / Export · 03 / Share</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- LV. 06 FINAL STAGE -->
+    <section id="contact" class="reveal">
+      <div class="final-box">
+        <div>
+          <div class="kicker-red" style="margin-bottom:8px">◆ FINAL STAGE // READY TO PLAY</div>
+          <h2 style="font-family:'Press Start 2P',monospace;font-size:20px;margin:0 0 10px;color:var(--cream)">LAUNCH BUGARCADE NOW.</h2>
+          <p class="lead" style="margin:0">Open the interactive screen map, test any website or app, and generate your QA report in seconds.</p>
+        </div>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="/app/">▶ OPEN TESTER APP</a>
+          <a class="btn btn-ghost" href="projects/web-view.html">EXPLORE DOCS</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <b>BUGARCADE</b> · HOSTED ON <b>ARCADE.SQATESTING.COM</b> · PLAYER 01 READY
+  </footer>
+  <script src="arcade.js"></script>
+</body>
+</html>
